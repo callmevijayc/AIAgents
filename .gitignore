@@ -1,0 +1,8 @@
+#ignore environment configuration file
+.env
+
+#ignore virutal environment
+.AIAgents
+
+RAG/chroma_db
+ 

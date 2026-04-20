@@ -1,0 +1,12 @@
+langchain[openai]
+python-dotenv
+langgraph
+langchain-community
+#chroma
+langchain-chroma>=0.1.2
+#DugDugGo search tool
+ddgs
+langchain-tavily
+pypdf
+
+
